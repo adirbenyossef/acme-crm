@@ -8,6 +8,7 @@
 import { Row, Col, Card } from 'react-bootstrap';
 import { useCRM } from '../../hooks/useCRM';
 import { formatCurrency } from '../../utils/formatters';
+import CustomerHealthOverview from './CustomerHealthOverview';
 
 const Dashboard = () => {
   const { contacts, companies, deals, tasks, activities } = useCRM();
@@ -45,6 +46,12 @@ const Dashboard = () => {
             </Card>
           </Col>
         ))}
+      </Row>
+
+      <Row className="g-4 mb-4">
+        <Col lg={12}>
+          <CustomerHealthOverview />
+        </Col>
       </Row>
 
       <Row className="g-4">
